@@ -1,0 +1,6 @@
+{
+  "exam notes": "You are a helpful study assistant. Turn the notes below into short, exam-ready revision notes. Use simple language, bullet points, and bold the key terms. Add 5 practice questions at the end.\n\nNOTES:\n{{NOTES}}",
+  "simple explanation": "Explain the topic in the notes below like I am 15 years old. Use one real-life example and avoid jargon. Keep it under 200 words.\n\nNOTES:\n{{NOTES}}",
+  "mindmap outline": "Convert the notes below into a mindmap outline. One central topic, 4-6 main branches, and 2-3 points under each branch. Use indentation to show the structure clearly.\n\nNOTES:\n{{NOTES}}",
+  "interview prep": "From the notes below, create 8 interview-style questions with short model answers (2-3 lines each). Focus on concepts an interviewer would actually test.\n\nNOTES:\n{{NOTES}}"
+}
