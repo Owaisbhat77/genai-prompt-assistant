@@ -1,0 +1,1 @@
+# No paid API and no heavy packages needed - this project runs on plain Python 3.10+\n
